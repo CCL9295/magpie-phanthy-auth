@@ -1,0 +1,43 @@
+{
+  "name": "magpie-phanthy-auth",
+  "version": "0.2.0",
+  "description": "[实验性/高风险，不建议使用] 范式 PhanthyWork (Phanthy) provider for magpie：账号封禁风险极高（作者账号已全部被封），伪装效果未经测试验证。",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "phanthy",
+    "phanthywork"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CCL9295/magpie-phanthy-auth.git"
+  },
+  "homepage": "https://github.com/CCL9295/magpie-phanthy-auth#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "magpie": {
+    "name": "范式 PhanthyWork（高风险，不建议用）",
+    "icon": "data:image/png;base64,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",
+    "maxConcurrency": 1,
+    "summary": {
+      "en": "[Experimental / HIGH BAN RISK - not recommended] PhanthyWork provider for magpie. The author's accounts were all banned and the client-spoofing was never verified.",
+      "zh": "【实验性 / 高封号风险，不建议使用】范式 PhanthyWork 的 magpie 插件。作者账号已全部被封，伪装效果未经测试验证，请勿使用主账号。"
+    }
+  }
+}
