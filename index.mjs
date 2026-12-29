@@ -26,7 +26,7 @@ import { join } from "node:path"
 // ── 配置 ──────────────────────────────────────────────────────────────
 
 const PROVIDER = "phanthy"
-const PROVIDER_NAME = "范式 PhanthyWork"
+const PROVIDER_NAME = "范式 PhanthyWork（高风险，不建议使用）"
 const BASE = "https://code.phanthy.com"
 const GATEWAY = `${BASE}/v1`
 const SDK = "@ai-sdk/openai-compatible"

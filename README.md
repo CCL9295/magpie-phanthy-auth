@@ -1,5 +1,7 @@
 # magpie-phanthy-auth
 
+> 仓库：<https://github.com/CCL9295/magpie-phanthy-auth>（GitHub topic `magpie-plugin`，Magpie 插件发现页的「非官方插件 · GitHub」会收录）
+>
 > ## ⚠️ 高风险警告：不建议使用
 >
 > - **封号风险极高**：Phanthy 对非官方客户端 / 异常调用有风控。**作者的账号已经全部被封完**（测试 OpenAI 兼容网关调用时收到 `403 disabled_account`：「当前账户已被封禁，请加微信群联系客服处理」）。
